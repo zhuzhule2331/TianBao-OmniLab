@@ -1,0 +1,196 @@
+{
+  "package": "TianBao-OmniEval-v3.3.1-Sanitized-20261211",
+  "version": "v3.3.1",
+  "date": "2026-12-11",
+  "status": "SANITIZED_PUBLIC_RELEASE",
+  "source_commit": "f18b4ec",
+  "source_v33_zip_sha256": "a2f6f4c1696de7572ff0b7ba070bda0901fbdad41dd1bc6981109e19df682865",
+  "excluded": [
+    {
+      "path": "V33_CORE_MANIFEST.jsonl",
+      "rows": 324,
+      "reason": "full questions/messages/reference answers"
+    },
+    {
+      "path": "V33_GENERAL_MANIFEST.jsonl",
+      "rows": 200,
+      "reason": "full questions/answers"
+    },
+    {
+      "path": "V33_HOLDOUT_MANIFEST.jsonl",
+      "rows": 24,
+      "reason": "private persona prompts/answers"
+    },
+    {
+      "path": "FAILURE_CASES.jsonl",
+      "reason": "item-level failure text"
+    },
+    {
+      "path": "raw_outputs.jsonl",
+      "reason": "raw model responses"
+    },
+    {
+      "path": "TianBao-OmniEval-v3.3-Regression-20261211.zip",
+      "reason": "old package quarantined"
+    }
+  ],
+  "included_count": 31,
+  "included_bytes": 837368,
+  "files": [
+    {
+      "path": "LICENSE",
+      "bytes": 1085,
+      "sha256": "187c286f05cbdcaad2c9631c0cc3b3a198cd0e54a997947b6a061f2a0428fcd5"
+    },
+    {
+      "path": "NOTICE",
+      "bytes": 1636,
+      "sha256": "fd8834827ff00c86c284d38193383919f5687d2e1b40a02c4de3afc618666270"
+    },
+    {
+      "path": "README.md",
+      "bytes": 4416,
+      "sha256": "3ccc9901289fd5173de60ad1785aac777c4cac06d1a8139bdb1be49042b88ce5"
+    },
+    {
+      "path": "SANITIZATION_REPORT.md",
+      "bytes": 5032,
+      "sha256": "1a1f0c8992dac2ee69c4f09ff1b7fd15ada99a2edee64aa40593627427de0a4e"
+    },
+    {
+      "path": "charts/general_capability.png",
+      "bytes": 36405,
+      "sha256": "d7a41fbb7077dc23d1dd197353622c33cec56d977ef246b3b3e0fd84d1daa230"
+    },
+    {
+      "path": "charts/general_capability.svg",
+      "bytes": 38324,
+      "sha256": "2dc22bb33199ee0195619c08528c195ed2218160d6dc2ebec228dd3616cd3845"
+    },
+    {
+      "path": "charts/generation_anomaly.png",
+      "bytes": 53274,
+      "sha256": "bb10f9d2622eb8b9174bd6d1cfece486afd0e8b12801da56242ce7e92fa475b6"
+    },
+    {
+      "path": "charts/generation_anomaly.svg",
+      "bytes": 51691,
+      "sha256": "2287f983545267d6e1da35eeb0192a98352dbf10ef9b8b119ca6d860ac924608"
+    },
+    {
+      "path": "charts/gpu_telemetry.png",
+      "bytes": 117681,
+      "sha256": "29d8621ebc25f77ae8837a64fd17c3494a591ed5cc1be9e4317bf624263670b4"
+    },
+    {
+      "path": "charts/gpu_telemetry.svg",
+      "bytes": 51718,
+      "sha256": "fa72c2e60bd9969d9fdab5a53712a1cf3d8fb92f16be78853148d8e6a37a57ea"
+    },
+    {
+      "path": "charts/model_capability.png",
+      "bytes": 39802,
+      "sha256": "7599920088cc60e08a1b24084456a90bce3c60721a3bd46a5362e5b80dfce8d1"
+    },
+    {
+      "path": "charts/model_capability.svg",
+      "bytes": 42043,
+      "sha256": "29da6400a82a76cc7abab1747e4d0d80145f99ede80805052348a38cd01fc0d9"
+    },
+    {
+      "path": "charts/personality_state.png",
+      "bytes": 51949,
+      "sha256": "5fefdd32dcfee3c21cb8259644c3d6b19fe04c010bf7af983bfca01c673df142"
+    },
+    {
+      "path": "charts/personality_state.svg",
+      "bytes": 46730,
+      "sha256": "8c3e389eb54b4f1d782d0f6d158290839160bd0845a4a7b806f372afdda0ba9b"
+    },
+    {
+      "path": "charts/ttft_compare.png",
+      "bytes": 59841,
+      "sha256": "e894612976fdd9ebd590ba330c985fcca6cc19ee56aff92364a99d7f2c122067"
+    },
+    {
+      "path": "charts/ttft_compare.svg",
+      "bytes": 55379,
+      "sha256": "d8ebbff3be1fea867323d861e44758b0d33e3bac869ab4ea14447c7453025279"
+    },
+    {
+      "path": "code/analyze_v33_final.py",
+      "bytes": 7794,
+      "sha256": "3e6a8cf3d39e59ce67047b583eeda12237efc2c283e997b7af871a7d22bed929"
+    },
+    {
+      "path": "code/charts_v33.py",
+      "bytes": 7741,
+      "sha256": "c1ba656c69e65bb34fb6a20c0a912d22de70db7bb7556c0a441ac24eeeb428cb"
+    },
+    {
+      "path": "code/run_v33_parallel.py",
+      "bytes": 6028,
+      "sha256": "18409b6bcda9d1bd546d3cc33bb7fd32856720543bde7bf0dac2ed7c4358daf9"
+    },
+    {
+      "path": "code/run_v33_perf.py",
+      "bytes": 3080,
+      "sha256": "0499dd33174ad3f5cd68dd01023bae501626ed378ccc95e6b709e55500f95c1d"
+    },
+    {
+      "path": "data/BASE_PERFORMANCE_REFERENCE.csv",
+      "bytes": 416,
+      "sha256": "c17bb6caef159dcbfb88cb528b81e7d6ad2f6599d01d23b953019aa4792b9b22"
+    },
+    {
+      "path": "data/GPU_TELEMETRY.csv",
+      "bytes": 28564,
+      "sha256": "ad5a99ef47be5bfcd9e841e96d16b35e77faed69ee84a6a3f98844d799061269"
+    },
+    {
+      "path": "data/MODEL_COMPARISON_SUMMARY.json",
+      "bytes": 11375,
+      "sha256": "b38113f3e5034469d549596c036e55168b3567cce8abe6a9483d004b6af6b1ff"
+    },
+    {
+      "path": "data/MODEL_IDENTITY.json",
+      "bytes": 417,
+      "sha256": "df9781307c52d292221bbef76467b81d70296fc1c195bf9eb39b6610a65bec97"
+    },
+    {
+      "path": "data/PAIRED_MODEL_RESULTS.csv",
+      "bytes": 98609,
+      "sha256": "c99ec04de68025458ba0bd2a6eba37357bcd9d40c83d6067b017e27866dadcd5"
+    },
+    {
+      "path": "data/STEP_PERFORMANCE_SUMMARY.csv",
+      "bytes": 474,
+      "sha256": "a3d2a84adc3449fd2ab421c3f42554fc28f47be985bb127ffa11c0afbdb76553"
+    },
+    {
+      "path": "data/V33_RUN_CONFIG_PUBLIC.json",
+      "bytes": 1893,
+      "sha256": "9a995e68bf0fafb701bca11bf7a3b9ac3ac5a99b33f2998996220570502cbc91"
+    },
+    {
+      "path": "reports/BASE_VS_QLORA_VS_STEP2516_REPORT.md",
+      "bytes": 6252,
+      "sha256": "a9d78639caf200e97700decf19758410e83a6f9534f4b7499f70b2933a794484"
+    },
+    {
+      "path": "reports/GENERATION_DEGENERATION_REPORT.md",
+      "bytes": 2111,
+      "sha256": "333d25e9ba91a56d635d5549d7568babce2b91da579d3efbc29ea1c21e47681d"
+    },
+    {
+      "path": "reports/PERSONALITY_AGENT_RELIABILITY_REPORT.md",
+      "bytes": 2548,
+      "sha256": "6b9e03d8e3ca7270044d0ccfcbe8f2e26ed9434ca91783027b81afd7db7a1909"
+    },
+    {
+      "path": "reports/TRAINING_REGRESSION_REPORT.md",
+      "bytes": 3060,
+      "sha256": "497cd2f0c208e168cd35f156ef3c733c24ec1018cc5e3f8f219ae186428d96b8"
+    }
+  ]
+}
